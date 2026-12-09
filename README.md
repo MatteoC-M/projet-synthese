@@ -1,6 +1,6 @@
 # Titre du jeu
 
-Phrase choc : Un jeux qui mélange le rogue lite et metroidvania 
+Phrase choc : Un jeux qui mélange le rogue lite et metroidvania (roguevanias)
 
 - Type de projet : jeu vidéo
 - Auteur : ...
@@ -105,15 +105,15 @@ Insérez l'image ici
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
+- Risque 1 : Voir trop grand et vouloir trop en mettre  (solution : ...)
 - Risque 2 : ... (solution : ...)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
+| 1 | La partie roguelite |
+| 2 | La partie Metroidvania |
 | 3 | ... |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
