@@ -3,7 +3,7 @@
 Phrase choc : Un jeux qui mélange le rogue lite et metroidvania (roguevanias)
 
 - Type de projet : jeu vidéo
-- Auteur : ...
+- Auteur : Matteo Caravecchia-Mimeault
 
 ## 1. L'analyse des besoins
 
@@ -17,8 +17,8 @@ Ce qui est important pour ce public : Être en quête d'aventure, ne la difficul
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| super Metroid | Son chemin non linéaire | Les contrôles sont difficiles | Pour obtenir les upgrades il faut allez dans le roguelite  |
+| Hades | Sa difficulté et sa rejouabilité | La répétition de boss | Il y a u une phase de jeux de plus |
 
 ## 2. Le concept
 
