@@ -22,27 +22,23 @@ Ce qui est important pour ce public : Être en quête d'aventure, ne la difficul
 
 ## 2. Le concept
 
-- Catégorie et genre : ...
-- Plateforme(s) : ...
+- Catégorie et genre : Metoide/Roguelite action
+- Plateforme(s) : Playstation/Xbox/Pc
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Le Roguelite peut duré environ une trentaine et il sera rejouer pour obtenir des upgrades et pour des armes, pour avancer dans le metroidvania.
 
 ### Les éléments importants appliqués au projet
-
-<!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
 - **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Échouer pour devenir plus fort et battre les ennemies qui te battaient avant.
 - **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Plus tu avance dans le rogue lite plus tu peux débloquer des meilleur capaciter.
 - **Les mécaniques** :
     - Objectif, condition de victoire, condition de défaite : Finir la quête (le metroidvania)   
     - Mécanique cœur : Se déplacer, pouvoir tuer les ennemies 
-    - Mécanique secondaire : ...
-- **La boucle et les phases de jeu** :
+    - Mécanique secondaire : récuperé des Items et ressouce quand tu tue des ennemies, pouvoir crafter des armes avec ces ressources. 
+- **La boucle et les phases de jeu** :  
     - Boucle (action → rétroaction → récompense) : Tu vas dans le rogue lite pour avoir des ressource, tu utilise c'est ressource pour avoir plus de capaciter, c'est capaciter vont t'aider dans la phase metroidvania.
     - Phase 1 : Rogue lite (transition : Tu récupère assez de ressource pour te faire ta prochaine cappaciter)
-    - Phase 2 : metroidvania (transition : Tu avance dans le metroidvania jusqu'a être de nouveau bloquer donc tu retourne dans le rogue lite.)
-- **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+    - Phase 2 : metroidvania (transition : Tu avance dans le metroidvania jusqu'a être de nouveau bloquer donc tu retourne dans le roguelite.)
 
 ### En quoi le concept répond aux attentes du public
 
@@ -52,7 +48,7 @@ Ce qui est important pour ce public : Être en quête d'aventure, ne la difficul
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Le pixel art car il est peut couteux et demande beaucoup moins de temps.
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
