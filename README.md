@@ -49,8 +49,8 @@ Ce qui est important pour ce public : Être en quête d'aventure, ne la difficul
 Insérez l'image ici
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Le pixel art car il est peut couteux et demande beaucoup moins de temps.
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : https://www.color-hex.com/palettes/111342.png
+    - Quel est le lien avec le projet? c'est l'univers dans lequel le jeux se passe. 
 - Typographies (au moins 2 graisses, pour le titre et l'interface) : <img width="862" height="86" alt="image" src="https://github.com/user-attachments/assets/c406cbc5-9b4e-4a24-9f77-6767216448d2" />
 
     - Quel est le lien avec le projet? ...
@@ -111,7 +111,7 @@ Insérez l'image ici
 |---|---|
 | 1 | La partie roguelite |
 | 2 | La partie Metroidvania |
-| 3 | ... |
+| 3 | Plus de boss et de niveaux |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
